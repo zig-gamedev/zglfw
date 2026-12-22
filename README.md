@@ -1,6 +1,6 @@
 # [zglfw](https://github.com/zig-gamedev/zglfw)
 
-Zig build package and bindings for [GLFW 3.4](https://github.com/glfw/glfw/releases/tag/3.4)
+Zig build package and bindings for [GLFW 3.5](https://github.com/glfw/glfw/releases/tag/3.5.1)
 
 ## Getting started
 

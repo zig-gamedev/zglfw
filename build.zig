@@ -123,7 +123,7 @@ pub fn build(b: *std.Build) void {
                     src_dir ++ "posix_module.c",
                     src_dir ++ "posix_poll.c",
                     src_dir ++ "nsgl_context.m",
-                    src_dir ++ "cocoa_time.c",
+                    src_dir ++ "macos_time.c",
                     src_dir ++ "cocoa_joystick.m",
                     src_dir ++ "cocoa_init.m",
                     src_dir ++ "cocoa_window.m",
@@ -256,6 +256,7 @@ fn linkSystemLibs(b: *std.Build, compile_step: *std.Build.Step.Compile, target: 
             compile_step.root_module.linkFramework("CoreServices", .{});
             compile_step.root_module.linkFramework("CoreGraphics", .{});
             compile_step.root_module.linkFramework("Foundation", .{});
+            compile_step.root_module.linkFramework("QuartzCore", .{});
         },
         .linux => {
             if (b.lazyDependency("system_sdk", .{})) |system_sdk| {
